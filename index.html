@@ -3,11 +3,6 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<!-- ============================================================
-     PORTAFOLIO DE CIBERSEGURIDAD  —  plantilla lista para editar
-     Cambia todo lo que esté [ENTRE CORCHETES] por tus datos.
-     Los comentarios en español te dicen qué poner en cada sitio.
-     ============================================================ -->
 <title>Re4perH4ck — Offensive Security</title>
 <meta name="description" content="Offensive security engineer, tooling builder and instructor. OSCP-level. Creator of letshack." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,7 +17,7 @@
     --text:#E7EAF0;
     --muted:#8B93A7;
     --faint:#5A6479;
-    --accent:#F0453E;      /* red-team crimson — the one bold choice */
+    --accent:#F0453E;
     --accent-dim:#7d1f1c;
     --ok:#3ECf8E;
     --mono:'JetBrains Mono',ui-monospace,monospace;
@@ -39,7 +34,6 @@
   a{color:inherit;text-decoration:none}
   .wrap{max-width:960px;margin:0 auto;padding:0 24px}
 
-  /* ---------- nav ---------- */
   nav{
     position:sticky;top:0;z-index:50;background:rgba(10,12,18,.82);
     backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
@@ -54,7 +48,6 @@
   .nav-links a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:2px}
   @media(max-width:620px){.nav-links{display:none}}
 
-  /* ---------- section framing (the signature: terminal prompts) ---------- */
   section{padding:96px 0}
   .eyebrow{font-family:var(--mono);font-size:13px;color:var(--accent);margin-bottom:18px}
   .eyebrow::before{content:"~/ ";color:var(--faint)}
@@ -62,7 +55,6 @@
     letter-spacing:-.02em;margin-bottom:14px}
   .lead{color:var(--muted);max-width:60ch}
 
-  /* ---------- hero ---------- */
   .hero{padding:110px 0 84px;position:relative}
   .term{
     font-family:var(--mono);font-size:14px;color:var(--muted);
@@ -94,7 +86,6 @@
   .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
   .btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
 
-  /* ---------- stats strip ---------- */
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
     background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
   .stat{background:var(--bg);padding:26px 20px;text-align:center}
@@ -103,7 +94,6 @@
   .stat .l{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:6px;letter-spacing:.02em}
   @media(max-width:620px){.stats{grid-template-columns:repeat(2,1fr)}}
 
-  /* ---------- arsenal ---------- */
   .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
   @media(max-width:720px){.grid-2{grid-template-columns:1fr}}
   .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;
@@ -115,7 +105,6 @@
   .tag{font-family:var(--mono);font-size:11.5px;color:var(--muted);
     border:1px solid var(--line);padding:5px 10px;border-radius:6px}
 
-  /* ---------- featured project ---------- */
   .feature{background:linear-gradient(180deg,var(--surface-2),var(--surface));
     border:1px solid var(--line);border-radius:16px;padding:38px;margin-top:36px;position:relative;overflow:hidden}
   .feature::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;
@@ -128,7 +117,6 @@
   .codeblock .p{color:var(--accent)}
   .codeblock .c{color:var(--faint)}
 
-  /* ---------- writeups list ---------- */
   .rows{margin-top:32px;border-top:1px solid var(--line)}
   .row{display:flex;align-items:baseline;gap:16px;padding:20px 4px;
     border-bottom:1px solid var(--line);transition:padding-left .2s,background .2s}
@@ -138,7 +126,6 @@
   .row .meta{font-family:var(--mono);font-size:12px;color:var(--muted);margin-left:auto;white-space:nowrap}
   .row .diff{color:var(--accent)}
 
-  /* ---------- contact ---------- */
   .contact{text-align:center;padding:110px 0}
   .contact h2{font-size:clamp(30px,6vw,52px)}
   .contact .lead{margin:0 auto 34px}
@@ -149,7 +136,6 @@
   footer{border-top:1px solid var(--line);padding:30px 0;
     font-family:var(--mono);font-size:12px;color:var(--faint);text-align:center}
 
-  /* ---------- scroll reveal ---------- */
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
   .reveal.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){
@@ -163,10 +149,10 @@
 
 <nav>
   <div class="nav-in">
-    <!-- Tu handle / alias -->
     <div class="brand">re4per<span>_</span></div>
     <div class="nav-links">
       <a href="#arsenal">arsenal</a>
+      <a href="#engagements">engagements</a>
       <a href="#tooling">tooling</a>
       <a href="#writeups">writeups</a>
       <a href="#teaching">teaching</a>
@@ -175,14 +161,12 @@
   </div>
 </nav>
 
-<!-- ==================== HERO ==================== -->
 <header class="hero">
   <div class="wrap">
     <div class="term reveal">
       <span class="dot"></span>
       <span>visitor@portfolio:~$ <span class="cmd">whoami</span></span>
     </div>
-    <!-- Tu nombre o alias. El apellido/segunda palabra va en rojo. -->
     <h1 class="reveal">Juan Pablo <span class="accent">Ortega García</span><span class="caret"></span></h1>
     <p class="hero-sub reveal">
       <b>Offensive security engineer</b> and instructor. I break into networks,
@@ -203,10 +187,8 @@
   </div>
 </header>
 
-<!-- ==================== STATS ==================== -->
 <div class="wrap">
   <div class="stats reveal">
-    <!-- Rellena con tus números reales. La cifra puede llevar <em> para el color. -->
     <div class="stat"><div class="n"><em>30</em></div><div class="l">HTB machines</div></div>
     <div class="stat"><div class="n"><em>2</em> yrs</div><div class="l">teaching security</div></div>
     <div class="stat"><div class="n"><em>7</em></div><div class="l">students prepped</div></div>
@@ -214,7 +196,6 @@
   </div>
 </div>
 
-<!-- ==================== ARSENAL / SKILLS ==================== -->
 <section id="arsenal">
   <div class="wrap">
     <div class="eyebrow reveal">arsenal</div>
@@ -262,7 +243,27 @@
   </div>
 </section>
 
-<!-- ==================== FEATURED PROJECT: letshack ==================== -->
+<section id="engagements" style="padding-top:0">
+  <div class="wrap">
+    <div class="eyebrow reveal">client work</div>
+    <h2 class="reveal">Engagements</h2>
+    <p class="lead reveal">Paid assessments delivered to real clients. Names withheld under confidentiality.</p>
+    <div class="feature reveal">
+      <div class="kicker">// spain · april 2026 · 2 weeks</div>
+      <h3>WordPress &amp; server security assessment</h3>
+      <p>Security assessment of a WordPress installation and associated server files for a
+        Spanish manufacturing company. Plugin and theme vulnerability analysis, configuration
+        review, file permission auditing and identification of exposed sensitive files.</p>
+      <p style="margin-bottom:22px">Delivered as a prioritized report with concrete remediation
+        steps for each finding.</p>
+      <div class="taglist">
+        <span class="tag">WordPress</span><span class="tag">web</span>
+        <span class="tag">server hardening</span><span class="tag">reporting</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="tooling" style="padding-top:0">
   <div class="wrap">
     <div class="eyebrow reveal">tooling</div>
@@ -282,9 +283,8 @@
 &nbsp;&nbsp;[+] smb resources ....... shares enumerated
       </div>
       <p style="margin-bottom:22px">Built from two years of running the same enumeration by hand and deciding to
-        turn the checklist into code. <!-- Cambia esto por 1-2 frases reales sobre por qué lo hiciste --></p>
+        turn the checklist into code.</p>
       <div class="cta-row">
-        <!-- Pon aquí el enlace real a tu repo -->
         <a class="btn btn-primary" href="https://github.com/Re4per-hack/letshack">View on GitHub →</a>
         <a class="btn btn-ghost" href="#writeups">See it in action</a>
       </div>
@@ -292,16 +292,13 @@
   </div>
 </section>
 
-<!-- ==================== WRITEUPS / MACHINES ==================== -->
 <section id="writeups">
   <div class="wrap">
     <div class="eyebrow reveal">writeups</div>
     <h2 class="reveal">Selected work</h2>
     <p class="lead reveal">A few boxes worth explaining — chosen for the technique, not the count.
-      Full writeups explain the <em>why</em>, not just the commands.
-      <!-- Respeta las reglas de HTB: solo máquinas retiradas. --></p>
+      Full writeups explain the <em>why</em>, not just the commands.</p>
     <div class="rows reveal">
-      <!-- Duplica una .row por cada writeup. Enlaza a tu blog/GitHub. -->
       <a class="row" href="https://re4per-hack.github.io/Hacked-Machines/flight.html">
         <span class="idx">01</span>
         <span class="title">Flight</span>
@@ -323,13 +320,14 @@
         <span class="meta">Kerberos · <span class="diff">Easy</span> · read →</span>
       </a>
     </div>
-       
+
     <div class="cta-row reveal" style="margin-top:34px">
       <a class="btn btn-primary" href="https://re4per-hack.github.io/Hacked-Machines/">Browse all machine writeups →</a>
       <span style="font-family:var(--mono);font-size:12.5px;color:var(--muted)">full archive on GitHub Pages</span>
     </div>
   </div>
 </section>
+
 <section id="teaching">
   <div class="wrap">
     <div class="eyebrow reveal">teaching</div>
@@ -341,21 +339,18 @@
         <div class="kicker">// founder</div>
         <h3>Kageacademy</h3>
         <p style="color:var(--muted);font-size:15px">Founded and ran a cybersecurity academy: built the curriculum,
-          taught the material, and mentored students from zero to hands-on.
-          <!-- Añade: nº de alumnos, tasa de aprobados OSCP, etc. --></p>
+          taught the material, and mentored students from zero to hands-on.</p>
       </div>
       <div class="card reveal">
         <div class="kicker">// freelance</div>
         <h3>OSCP preparation</h3>
         <p style="color:var(--muted);font-size:15px">Coached students one-on-one through methodology, enumeration
-          discipline and the exam mindset. <b>7 prepared, 5 passed.</b>
-          <!-- Pon tus números reales. Un testimonio corto aquí vale oro. --></p>
+          discipline and the exam mindset. <b>7 prepared, 5 passed.</b></p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ==================== CONTACT ==================== -->
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="eyebrow reveal" style="display:inline-block">contact</div>
@@ -363,12 +358,10 @@
     <p class="lead reveal">Open to offensive security roles and freelance engagements.
       Fastest way to reach me is below.</p>
     <div class="links reveal">
-      <!-- Reemplaza cada # con tu enlace real -->
       <a href="mailto:i4mre4per@gmail.com">email</a>
       <a href="https://github.com/Re4per-hack">GitHub</a>
       <a href="https://app.hackthebox.com/users/651765">Hack The Box</a>
       <a href="https://www.linkedin.com/in/juan-pablo-ortega-garcia-711a19353/">LinkedIn</a>
-      <a href="https://kageacademy.com">Kageacademy</a>
     </div>
   </div>
 </section>
@@ -378,7 +371,6 @@
 </footer>
 
 <script>
-  // reveal on scroll (respeta reduced-motion vía CSS)
   const io = new IntersectionObserver((entries)=>{
     entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
   },{threshold:.12});
